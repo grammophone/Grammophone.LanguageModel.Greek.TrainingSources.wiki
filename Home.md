@@ -11,7 +11,7 @@ The above are summarized in the following UML diagram.
 
 ![Greek training source classes](http://s10.postimg.org/lfgq5gmt5/Greek_training_sources.png)
 
-The actual files being used from the above sources are included inside the 'Training sets' directory of project [Gramma.TrainingApplication](https://github.com/grammophone/Gramma.TrainingApplication).
+The actual files being used from the above sources are included inside the 'Gramma.Inference.Trainer/Training sets' directory of Visual Studio solution repository [Gramma.CoreDevelopment](https://github.com/grammophone/Gramma.CoreDevelopment).
 
 This project requires that the following projects be in sibling directories:
 * [Gramma.BetaImport](https://github.com/grammophone/Gramma.BetaImport)
